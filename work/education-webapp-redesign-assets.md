@@ -3,7 +3,7 @@
 작성일: 2026-08-29
 재감사 갱신: 2026-08-30
 대상 브랜치 상태: 리디자인 작업 트리(커밋·푸시·배포 전)
-참조 규칙: `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md`
+참조 규칙: `~/.codex/skills/education-webapp-redesign/references/asset-safety.md`
 
 ## 판정 요약
 
@@ -56,8 +56,8 @@
 
 | 역할 | 상태 | 실제 경로 | 적용 결과 |
 |---|---|---|---|
-| `$imagegen` | available | `/Users/kimhongnyeon/.codex/skills/.system/imagegen/SKILL.md` | 일반 장식 이미지가 문자 중심 학습 위계를 개선한다는 근거가 없어 호출하지 않음 |
-| `$impeccable` | available | `/Users/kimhongnyeon/.agents/skills/impeccable/SKILL.md` | 기존 표면·상태·접근성 변경을 점검하고 새 이미지 필요성을 검토 |
-| `$ui-ux-pro-max` | available | `/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md` | 이미지·외부 폰트보다 semantic HTML·focus·44px·reduced-motion 규칙을 우선 |
+| `$imagegen` | available | `~/.codex/skills/.system/imagegen/SKILL.md` | 일반 장식 이미지가 문자 중심 학습 위계를 개선한다는 근거가 없어 호출하지 않음 |
+| `$impeccable` | available | `~/.agents/skills/impeccable/SKILL.md` | 기존 표면·상태·접근성 변경을 점검하고 새 이미지 필요성을 검토 |
+| `$ui-ux-pro-max` | available | `~/.codex/skills/ui-ux-pro-max/SKILL.md` | 이미지·외부 폰트보다 semantic HTML·focus·44px·reduced-motion 규칙을 우선 |
 
 이번 후속 보완에서도 새 이미지, 외부 URL, raster import, `srcset`, CSS `url()`은 추가하지 않았습니다. `public/favicon.svg`와 20개 MP3의 원본·경로·대본 계약은 변경하지 않았습니다.

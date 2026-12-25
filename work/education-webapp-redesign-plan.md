@@ -445,11 +445,11 @@ npm run test:e2e -- tests/e2e/learner-flow.spec.ts tests/e2e/center-layout.spec.
 
 | 역할 | 상태 | 실제 `SKILL.md` 경로 | 읽은 시점 (KST) | 실행 기록 |
 |---|---|---|---|---|
-| `$education-webapp-redesign` | available | `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md` | 2026-08-30 12:44 | 상위 오케스트레이션 지침으로 적용 |
-| `$impeccable` | available | `/Users/kimhongnyeon/.agents/skills/impeccable/SKILL.md` | 2026-08-30 12:44 | context·new-work·craft-floor 읽기, 초기/최종 감사에 적용 |
-| `$ui-ux-pro-max` | available | `/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md` 및 동일 내용 `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30 12:45 | design-system·UX·React 검색 실행; 기존 제품 제약을 우선 |
-| `$redesign-existing-projects` | available | `/Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md` | 2026-08-30 12:44 | scan/diagnose/fix 체크리스트를 현재 코드 검토에 적용 |
-| `$imagegen` | available | `/Users/kimhongnyeon/.codex/skills/.system/imagegen/SKILL.md` | 2026-08-30 12:44 | 자산 감사 후 학습상 필요가 없으면 호출하지 않음 |
+| `$education-webapp-redesign` | available | `~/.codex/skills/education-webapp-redesign/SKILL.md` | 2026-08-30 12:44 | 상위 오케스트레이션 지침으로 적용 |
+| `$impeccable` | available | `~/.agents/skills/impeccable/SKILL.md` | 2026-08-30 12:44 | context·new-work·craft-floor 읽기, 초기/최종 감사에 적용 |
+| `$ui-ux-pro-max` | available | `~/.codex/skills/ui-ux-pro-max/SKILL.md` 및 동일 내용 `~/.agents/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30 12:45 | design-system·UX·React 검색 실행; 기존 제품 제약을 우선 |
+| `$redesign-existing-projects` | available | `~/.agents/skills/redesign-existing-projects/SKILL.md` | 2026-08-30 12:44 | scan/diagnose/fix 체크리스트를 현재 코드 검토에 적용 |
+| `$imagegen` | available | `~/.codex/skills/.system/imagegen/SKILL.md` | 2026-08-30 12:44 | 자산 감사 후 학습상 필요가 없으면 호출하지 않음 |
 
 `ui-ux-pro-max`의 검색 결과에서 제안한 외부 Google Fonts·장식 중심 패턴·테스트에 없는 증언 섹션은 개인정보·외부 의존성·문자 중심 MVP 계약과 충돌하므로 채택하지 않습니다. 검색으로 확인한 키 규칙은 의미 있는 semantic HTML, 44px 조작 영역, 보이는 focus, reduced-motion, 고정 요소가 focus를 가리지 않게 하는 것입니다.
 

@@ -194,7 +194,7 @@ src/
   - `npm run test:privacy` → privacy 경계 테스트 통과
   - `npm run test:release-artifacts` → 산출물 격리 테스트 통과
   - `npm run build` → Vite production build 성공
-  - `node /Users/kimhongnyeon/.agents/skills/impeccable/scripts/detect.mjs --json src/app/App.tsx src/app/MissionFlow.tsx src/features/center/SignalCenter.tsx src/features/record/CommunicationRecord.tsx` → 기존 의도적 `border-inline-start` 경고 외 새 위반 없음
+  - `node ~/.agents/skills/impeccable/scripts/detect.mjs --json src/app/App.tsx src/app/MissionFlow.tsx src/features/center/SignalCenter.tsx src/features/record/CommunicationRecord.tsx` → 기존 의도적 `border-inline-start` 경고 외 새 위반 없음
 - 실행 결과: 위 명령을 모두 실행했고 각 exit 0입니다. detector 결과는 `[]`로 새 위반이 없었습니다.
 
 ### Task 5 — 동일 브라우저 시나리오 재검증

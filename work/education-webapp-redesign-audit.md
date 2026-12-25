@@ -180,10 +180,10 @@ VoiceOver: 프로젝트 규칙에 따라 구현·검증하지 않음
 
 | 역할 | 상태 | 확인 경로·시점 | 이번 감사에서의 사용 |
 |---|---|---|---|
-| `$impeccable` | available | `/Users/kimhongnyeon/.agents/skills/impeccable/SKILL.md`, 2026-08-30 12:44 KST | context·new-work·craft-floor의 접근성·표면·상태 체크리스트 적용 |
-| `$ui-ux-pro-max` | available | `/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md`, 2026-08-30 12:45 KST | design-system, `ux`, `react` 검색 실행; 검색 결과와 제품 제약을 대조 |
-| `$redesign-existing-projects` | available | `/Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md`, 2026-08-30 12:44 KST | 기존 스택 보존·scan/diagnose/fix 순서 적용 |
-| `$imagegen` | available | `/Users/kimhongnyeon/.codex/skills/.system/imagegen/SKILL.md`, 2026-08-30 12:44 KST | 자산 안전 규칙 확인; 새 이미지 필요성이 없어 호출하지 않음 |
+| `$impeccable` | available | `~/.agents/skills/impeccable/SKILL.md`, 2026-08-30 12:44 KST | context·new-work·craft-floor의 접근성·표면·상태 체크리스트 적용 |
+| `$ui-ux-pro-max` | available | `~/.codex/skills/ui-ux-pro-max/SKILL.md`, 2026-08-30 12:45 KST | design-system, `ux`, `react` 검색 실행; 검색 결과와 제품 제약을 대조 |
+| `$redesign-existing-projects` | available | `~/.agents/skills/redesign-existing-projects/SKILL.md`, 2026-08-30 12:44 KST | 기존 스택 보존·scan/diagnose/fix 순서 적용 |
+| `$imagegen` | available | `~/.codex/skills/.system/imagegen/SKILL.md`, 2026-08-30 12:44 KST | 자산 안전 규칙 확인; 새 이미지 필요성이 없어 호출하지 않음 |
 
 `ui-ux-pro-max` 검색은 외부 폰트와 장식 중심 패턴을 제안했지만, 이 앱의 외부 요청 금지·문자 중심 학습·라이트 모드 계약과 충돌하므로 채택하지 않았습니다. 적용한 검색 근거는 semantic HTML, 44px 조작 영역, 보이는 focus, reduced motion, 고정 요소가 focus를 가리지 않게 하는 규칙입니다.
 

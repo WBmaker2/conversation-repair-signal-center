@@ -68,7 +68,7 @@
 
 - 초등학생·교사의 실제 수동 사용성, 실제 터치 체감, 물리 기기 200% 확대, 실제 MP3 청취 정합성은 `pending`입니다.
 - VoiceOver 구현·검증은 프로젝트 규칙에 따라 제외했습니다.
-- 2026-08-29 기록의 `unavailable/not run` 표기는 당시 실행 시점의 역사적 상태입니다. 2026-08-30 재감사에서는 `$impeccable`(`/Users/kimhongnyeon/.agents/skills/impeccable/SKILL.md`), `$ui-ux-pro-max`(`/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md`), `$redesign-existing-projects`(`/Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md`), `$imagegen`(`/Users/kimhongnyeon/.codex/skills/.system/imagegen/SKILL.md`)을 available로 확인하고 필요한 체크리스트·검색·자산 안전 규칙을 적용했습니다.
+- 2026-08-29 기록의 `unavailable/not run` 표기는 당시 실행 시점의 역사적 상태입니다. 2026-08-30 재감사에서는 `$impeccable`(`~/.agents/skills/impeccable/SKILL.md`), `$ui-ux-pro-max`(`~/.codex/skills/ui-ux-pro-max/SKILL.md`), `$redesign-existing-projects`(`~/.agents/skills/redesign-existing-projects/SKILL.md`), `$imagegen`(`~/.codex/skills/.system/imagegen/SKILL.md`)을 available로 확인하고 필요한 체크리스트·검색·자산 안전 규칙을 적용했습니다.
 
 ## 릴리스 상태와 롤백
 

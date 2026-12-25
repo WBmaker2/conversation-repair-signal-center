@@ -35,7 +35,7 @@
 | `npm run test:privacy` | 5 tests passed |
 | `npm run test:release-artifacts` | 1 test passed |
 | `npm run build` | Vite production build 성공 |
-| `node /Users/kimhongnyeon/.agents/skills/impeccable/scripts/detect.mjs --json src/app/App.tsx src/app/MissionFlow.tsx src/features/center/SignalCenter.tsx src/features/record/CommunicationRecord.tsx` | `[]` |
+| `node ~/.agents/skills/impeccable/scripts/detect.mjs --json src/app/App.tsx src/app/MissionFlow.tsx src/features/center/SignalCenter.tsx src/features/record/CommunicationRecord.tsx` | `[]` |
 | `git diff --check` | whitespace 오류 없음 |
 
 ## 브라우저 증거
