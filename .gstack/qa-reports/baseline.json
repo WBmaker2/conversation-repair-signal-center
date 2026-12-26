@@ -1,0 +1,60 @@
+{
+  "app": "Conversation Repair Signal Center",
+  "date": "2026-08-28",
+  "url": "https://wbmaker2.github.io/conversation-repair-signal-center/",
+  "branch": "main",
+  "commit": "c0ac7ec",
+  "tier": "Exhaustive",
+  "healthScore": 79,
+  "issueCounts": {
+    "critical": 0,
+    "high": 3,
+    "medium": 6,
+    "low": 1,
+    "total": 10
+  },
+  "categoryScores": {
+    "console": 100,
+    "links": 100,
+    "visual": 74,
+    "functional": 84,
+    "ux": 67,
+    "contentAssessment": 68,
+    "performance": 93,
+    "accessibility": 82
+  },
+  "screenshots": 14,
+  "sourceChanged": false,
+  "manualAcceptancePending": [
+    "child participant observation",
+    "macOS VoiceOver order and language switching",
+    "human listening of 20 MP3 files",
+    "physical 375px touch and visual review",
+    "actual browser 200% visual review",
+    "macOS reduced-motion feel",
+    "teacher copy and classroom-context review"
+  ],
+  "issues": [
+    {"id": "ISSUE-001", "severity": "high", "title": "First mission CTA below first viewport", "status": "deferred"},
+    {"id": "ISSUE-002", "severity": "high", "title": "Scenario/support text leaks accepted answer", "status": "deferred"},
+    {"id": "ISSUE-003", "severity": "high", "title": "One-way flow without progress or mid-flow recovery", "status": "deferred"},
+    {"id": "ISSUE-004", "severity": "medium", "title": "Mission grid CSS is not attached to the rendered wrapper", "status": "deferred"},
+    {"id": "ISSUE-005", "severity": "medium", "title": "Grade filter lacks visible selected state", "status": "deferred"},
+    {"id": "ISSUE-006", "severity": "medium", "title": "Critical action emphasis is inconsistent across phases", "status": "deferred"},
+    {"id": "ISSUE-007", "severity": "medium", "title": "Student-facing headings rely on technical metaphors", "status": "deferred"},
+    {"id": "ISSUE-008", "severity": "medium", "title": "Completion view lacks student takeaway and next action", "status": "deferred"},
+    {"id": "ISSUE-009", "severity": "low", "title": "Audio playback rejection is silent", "status": "deferred"},
+    {"id": "ISSUE-010", "severity": "medium", "title": "Desktop 200% update dialog may clip above viewport", "status": "manual-confirmation-required"}
+  ],
+  "automatedChecks": {
+    "lint": "pass",
+    "typecheck": "pass",
+    "unitTests": "197 passed",
+    "sourceSize": "pass",
+    "privacy": "pass",
+    "audio": "20 assets pass",
+    "releaseArtifacts": "pass",
+    "build": "pass",
+    "productionAudit": "0 vulnerabilities"
+  }
+}
